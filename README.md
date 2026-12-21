@@ -1,0 +1,35 @@
+# Neural Networks · Zero to Hero
+
+Independent study notes for [Andrej Karpathy’s course](https://karpathy.ai/zero-to-hero.html), followed by his GPT-2 reproduction walkthrough. Each article explains the implementation decisions. Open the linked notebooks for Karpathy’s original experiments. Times in section headings jump directly to the corresponding discussion.
+
+| Lecture | Article | Original notebooks |
+|---|---|---|
+| 01 | [Micrograd — how a neural network learns](01-micrograd/Notes.md) | [Notebook 1](01-micrograd/micrograd_lecture_first_half_roughly.ipynb) · [Notebook 2](01-micrograd/micrograd_lecture_second_half_roughly.ipynb) |
+
+## Getting started
+
+Use a Python environment with JupyterLab. Install the packages needed for the chapter you’re reading. Run Jupyter from the repository root and open a notebook in its lecture folder.
+
+```bash
+python -m pip install jupyterlab torch numpy matplotlib graphviz
+python -m jupyter lab
+```
+
+- **Micrograd** also needs the Graphviz system program for drawing graphs. Read the two halves in order.
+- **Makemore** uses [names.txt](https://raw.githubusercontent.com/karpathy/makemore/master/names.txt). Run the following once from the repository root to put the dataset next to each notebook.
+
+```python
+from pathlib import Path
+from urllib.request import urlopen
+
+data = urlopen("https://raw.githubusercontent.com/karpathy/makemore/master/names.txt").read()
+for directory in Path(".").glob("0[2-6]-makemore-*"):
+    (directory / "names.txt").write_bytes(data)
+```
+
+- **GPT and tokenization** use Karpathy’s linked Colab files. Some cells use shell commands, network downloads or accelerator settings. For local use, see the article for each lecture.
+- **GPT-2** uses a companion notebook alongside a separate training repository. The final log plot needs training results.
+
+## Sources
+
+The first eight topics follow the [official syllabus](https://github.com/karpathy/nn-zero-to-hero). Lecture 9 extends it with [build-nanogpt](https://github.com/karpathy/build-nanogpt). The notebooks are unmodified snapshots by Andrej Karpathy. Each article links its original source. The included MIT notice comes from the course repository. Separately sourced materials retain their upstream terms. The articles are independent explanations based on the notebooks, lecture chapters and accompanying code.
