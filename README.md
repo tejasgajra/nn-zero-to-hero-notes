@@ -8,6 +8,7 @@ Independent study notes for [Andrej Karpathy’s course](https://karpathy.ai/zer
 | 02 | [Makemore 1 — a language model in a table](02-makemore-bigrams/Notes.md) | [Notebook](02-makemore-bigrams/makemore_part1_bigrams.ipynb) |
 | 03 | [Makemore 2 — learning which characters behave alike](03-makemore-mlp/Notes.md) | [Notebook](03-makemore-mlp/makemore_part2_mlp.ipynb) |
 | 04 | [Makemore 3 — why a network can start out confidently wrong](04-makemore-batchnorm/Notes.md) | [Notebook](04-makemore-batchnorm/makemore_part3_bn.ipynb) |
+| 05 | [Makemore 4 — backpropagation by hand](05-makemore-backprop/Notes.md) | [Notebook](05-makemore-backprop/makemore_part4_backprop.ipynb) |
 
 ## Getting started
 
