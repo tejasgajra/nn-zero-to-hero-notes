@@ -5,6 +5,7 @@ Independent study notes for [Andrej Karpathy’s course](https://karpathy.ai/zer
 | Lecture | Article | Original notebooks |
 |---|---|---|
 | 01 | [Micrograd — how a neural network learns](01-micrograd/Notes.md) | [Notebook 1](01-micrograd/micrograd_lecture_first_half_roughly.ipynb) · [Notebook 2](01-micrograd/micrograd_lecture_second_half_roughly.ipynb) |
+| 02 | [Makemore 1 — a language model in a table](02-makemore-bigrams/Notes.md) | [Notebook](02-makemore-bigrams/makemore_part1_bigrams.ipynb) |
 
 ## Getting started
 
