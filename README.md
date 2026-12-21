@@ -11,6 +11,7 @@ Independent study notes for [Andrej Karpathy’s course](https://karpathy.ai/zer
 | 05 | [Makemore 4 — backpropagation by hand](05-makemore-backprop/Notes.md) | [Notebook](05-makemore-backprop/makemore_part4_backprop.ipynb) |
 | 06 | [Makemore 5 — building a WaveNet-style hierarchy](06-makemore-wavenet/Notes.md) | [Notebook](06-makemore-wavenet/makemore_part5_cnn1.ipynb) |
 | 07 | [Building GPT — how attention learns where to look](07-build-gpt/Notes.md) | [Notebook](07-build-gpt/gpt.ipynb) |
+| 08 | [The GPT tokenizer — what the model actually reads](08-gpt-tokenizer/Notes.md) | [Notebook](08-gpt-tokenizer/tokenizer.ipynb) |
 
 ## Getting started
 
