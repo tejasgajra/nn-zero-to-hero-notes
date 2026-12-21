@@ -10,6 +10,7 @@ Independent study notes for [Andrej Karpathy’s course](https://karpathy.ai/zer
 | 04 | [Makemore 3 — why a network can start out confidently wrong](04-makemore-batchnorm/Notes.md) | [Notebook](04-makemore-batchnorm/makemore_part3_bn.ipynb) |
 | 05 | [Makemore 4 — backpropagation by hand](05-makemore-backprop/Notes.md) | [Notebook](05-makemore-backprop/makemore_part4_backprop.ipynb) |
 | 06 | [Makemore 5 — building a WaveNet-style hierarchy](06-makemore-wavenet/Notes.md) | [Notebook](06-makemore-wavenet/makemore_part5_cnn1.ipynb) |
+| 07 | [Building GPT — how attention learns where to look](07-build-gpt/Notes.md) | [Notebook](07-build-gpt/gpt.ipynb) |
 
 ## Getting started
 
