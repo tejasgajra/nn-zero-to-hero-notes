@@ -1,5 +1,7 @@
 # Neural Networks · Zero to Hero
 
+**After Zero to Hero → [Training and inference systems roadmap](ROADMAP.md)** · A 24-week, project-based path through pretraining, CUDA, FlashAttention, KV caching, serving, distributed systems and DeepSeek-V4.1-Flash. Start with the [runnable KV-cache exercise](ROADMAP.md#start-here).
+
 Independent study notes for [Andrej Karpathy’s course](https://karpathy.ai/zero-to-hero.html), followed by his GPT-2 reproduction walkthrough. Each article explains the implementation decisions. Open the linked notebooks for Karpathy’s original experiments. Times in section headings jump directly to the corresponding discussion.
 
 | Lecture | Article | Original notebooks |
